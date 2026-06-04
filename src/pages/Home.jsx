@@ -1,6 +1,6 @@
 // src/pages/Home.jsx
 import React from 'react';
-import heroSVG from '../assets/home-data-graphic.svg?raw';
+import treeImage from '../assets/Tree.jpg';
 
 /**
  * Home Page Component
@@ -24,11 +24,9 @@ function Home({ setCurrentPage }) {
           </button>
         </div>
         <div className="hero-image-wrapper">
-          <div
-            className="hero-image"
-            aria-hidden="false"
-            dangerouslySetInnerHTML={{ __html: heroSVG }}
-          />
+          <div className="hero-image">
+            <img src={treeImage} alt="Tree visualization of product categories" />
+          </div>
         </div>
       </div>
 
