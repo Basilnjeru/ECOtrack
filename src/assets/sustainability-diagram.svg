@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="diagramTitle diagramDesc">
+  <title id="diagramTitle">ECOtrack sustainability diagram</title>
+  <desc id="diagramDesc">A simple diagram showing reduce, reuse, recycle, and circular usage for eco-conscious living.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81c784" />
+      <stop offset="100%" stop-color="#2e7d32" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="#f1f8ed" />
+  <circle cx="160" cy="180" r="80" fill="#ffffff" stroke="#a5d6a7" stroke-width="18" />
+  <circle cx="320" cy="180" r="80" fill="#ffffff" stroke="#a5d6a7" stroke-width="18" />
+  <circle cx="480" cy="180" r="80" fill="#ffffff" stroke="#a5d6a7" stroke-width="18" />
+  <text x="160" y="185" text-anchor="middle" font-size="20" fill="#2e7d32" font-family="sans-serif" font-weight="700">Reduce</text>
+  <text x="320" y="185" text-anchor="middle" font-size="20" fill="#2e7d32" font-family="sans-serif" font-weight="700">Reuse</text>
+  <text x="480" y="185" text-anchor="middle" font-size="20" fill="#2e7d32" font-family="sans-serif" font-weight="700">Recycle</text>
+  <path d="M240 180h80" stroke="#2e7d32" stroke-width="12" marker-end="url(#arrow)" />
+  <path d="M360 180h80" stroke="#2e7d32" stroke-width="12" marker-end="url(#arrow)" />
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32" />
+    </marker>
+  </defs>
+</svg>

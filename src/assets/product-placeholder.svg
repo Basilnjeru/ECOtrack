@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-labelledby="placeholderTitle placeholderDesc">
+  <title id="placeholderTitle">Eco-friendly product placeholder</title>
+  <desc id="placeholderDesc">A simple green product illustration used as a placeholder image for ECOtrack products.</desc>
+  <rect width="320" height="240" rx="24" fill="#e8f5e9" />
+  <circle cx="160" cy="100" r="48" fill="#2e7d32" opacity="0.2" />
+  <path d="M88 156c20-24 40-36 72-36s52 12 72 36" fill="none" stroke="#2e7d32" stroke-width="10" stroke-linecap="round" />
+  <rect x="104" y="64" width="112" height="88" rx="16" fill="#ffffff" stroke="#81c784" stroke-width="10" />
+  <path d="M124 104h72M124 132h72" stroke="#2e7d32" stroke-width="10" stroke-linecap="round" />
+</svg>
